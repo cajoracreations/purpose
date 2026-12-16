@@ -106,6 +106,23 @@ footer a{color:#a9cbd1}
   .art{width:380px}
   section{padding:4.2rem 0}
 }
+
+/* Two chapters (videos) */
+.chapters{background:var(--cream-2);border-top:1px solid #d6e0de;border-bottom:1px solid #d6e0de}
+.chapters-intro{max-width:720px;margin:0 auto 2.2rem;text-align:center}
+.chapters-intro p{margin:0 0 1rem}
+.video-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:stretch}
+.video-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid #d6e0de;border-top:4px solid var(--teal);border-radius:10px;padding:1.4rem 1.2rem 1.6rem;text-align:center;box-shadow:0 4px 14px rgba(51,86,104,.06)}
+.video-card h3{font-size:clamp(1.5rem,3vw,1.9rem);margin:0 0 .3em}
+.video-card .video{width:100%;margin:0 0 1.1rem;border-width:4px}
+.video-card .chapter-meta{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.25rem;color:var(--slate);margin:0 0 .6rem}
+.video-card p:last-child{margin-bottom:0}
+.chapters-close{max-width:720px;margin:2.4rem auto 0;text-align:center}
+.chapters-close p{margin:0 0 .8rem}
+.chapters-close .sign{font-family:"Great Vibes",cursive;font-size:1.9rem;color:var(--blue);margin:1rem 0 1.4rem}
+@media (min-width:760px){
+  .video-grid{grid-template-columns:1fr 1fr;gap:2.2rem}
+}
 </style>
 </head>
 <body>
@@ -143,6 +160,41 @@ footer a{color:#a9cbd1}
         <a class="btn" id="listen-btn-2" href="https://distrokid.com/hyperfollow/graceintheglitch/purpose-prevails" target="_blank" rel="noopener">Pre-save</a>
         <a class="btn ghost" href="https://suno.com/@graceintheglitch" target="_blank" rel="noopener">More on Suno</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="chapters" id="chapters">
+  <div class="wrap">
+    <h2>One Song. Two Chapters. One Faithful God.</h2>
+    <div class="divider" aria-hidden="true"><span>&#9835;</span></div>
+    <div class="chapters-intro">
+      <p>Purpose Prevails was written during a season of uncertainty, interrupted plans, and learning to surrender.</p>
+      <p>One year later, the song remains the same, but looking back offers a different perspective.</p>
+      <p>Both videos are part of the journey. Neither replaces the other. Together, they tell a continuing testimony of God's faithfulness.</p>
+    </div>
+    <div class="video-grid">
+      <article class="video-card">
+        <h3>Then &mdash; Surrender in the Uncertainty</h3>
+        <p class="chapter-meta">December 2025 | Original Music Video</p>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/M5boyZziSZ4" title="Purpose Prevails | Original Music Video, December 2025 | Grace in the Glitch" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>A song born in the middle of life's roadblocks, detours, and soul-wrecks. An expression of faith when the road ahead wasn't clear.</p>
+      </article>
+      <article class="video-card">
+        <h3>Now &mdash; Looking Back with Gratitude, Forward with Trust</h3>
+        <p class="chapter-meta">December 2026 | Anniversary Music Video</p>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/VZ0qhZn2ROU" title="Purpose Prevails | Anniversary Music Video, December 2026 | Grace in the Glitch" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>A reflection on the golden threads of God's faithfulness, the unexpected connections, and the seeds that were growing even when I couldn't see them.</p>
+      </article>
+    </div>
+    <div class="chapters-close">
+      <p>Not because every question has been answered or every struggle resolved, but because His purpose prevails.</p>
+      <p>The journey continues.</p>
+      <p class="sign">Grace in the Glitch ~ Jennifer Leigh Nelson</p>
     </div>
   </div>
 </section>
